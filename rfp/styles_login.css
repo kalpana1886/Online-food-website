@@ -1,0 +1,105 @@
+/* Reset default styles */
+body, h2, p, input, button {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f9ffe6; /* Soft light yellow background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Login Container */
+.login-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #228B22; /* Vibrant classic green */
+    margin-bottom: 20px;
+    transition: color 0.3s ease;
+}
+
+h2:hover {
+    color: #F0E68C; /* Light yellow on hover */
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    color: #2E7D32; /* Medium classic green */
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #A5D6A7; /* Soft green border */
+    border-radius: 8px;
+    font-size: 14px;
+    color: #2F4F4F; /* Dark text for readability */
+    outline: none;
+    background-color: #F1F8E9; /* Very light green background */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus {
+    border-color: #C5E1A5; /* Light pastel green */
+    box-shadow: 0 0 6px rgba(197, 225, 165, 0.5);
+}
+
+/* Button with Light Yellow Hover */
+button {
+    width: 100%;
+    padding: 12px 0;
+    background-color: #4CAF50; /* Bright classic green */
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    background-color: #D9F99D; /* Light yellow-green hover */
+    color: #2E7D32; /* Darker green text */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(217, 249, 157, 0.3);
+}
+
+p {
+    font-size: 14px;
+    color: #2E7D32; /* Medium green for text */
+    margin-top: 20px;
+}
+
+a {
+    color: #66BB6A; /* Soft green for links */
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+a:hover {
+    color: #F0E68C; /* Light yellow on hover */
+    transform: scale(1.1); /* Slight zoom effect */
+}
+

@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Food Ordering System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.8.1/font/bootstrap-icons.min.css" rel="stylesheet">
+
+
+
+</head>
+<body>
+    <header>
+        <h1>Online Food Ordering System</h1>
+        <p>Your favorite meal, in minutes.</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul class="navbar">
+
+            <li><a href="#" onclick="showSection('home')" ><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house-door" viewBox="0 0 16 16">
+                <path d="M8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4.5a.5.5 0 0 0 .5-.5v-4h2v4a.5.5 0 0 0 .5.5H14a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM2.5 14V7.707l5.5-5.5 5.5 5.5V14H10v-4a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v4z"/>
+              </svg> Home</a></li>
+            <li><a href="#" onclick="showSection('menu')"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-menu-down" viewBox="0 0 16 16">
+                <path d="M7.646.146a.5.5 0 0 1 .708 0L10.207 2H14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h3.793zM1 7v3h14V7zm14-1V4a1 1 0 0 0-1-1h-3.793a1 1 0 0 1-.707-.293L8 1.207l-1.5 1.5A1 1 0 0 1 5.793 3H2a1 1 0 0 0-1 1v2zm0 5H1v2a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1zM2 4.5a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 0 1h-8a.5.5 0 0 1-.5-.5m0 4a.5.5 0 0 1 .5-.5h11a.5.5 0 0 1 0 1h-11a.5.5 0 0 1-.5-.5m0 4a.5.5 0 0 1 .5-.5h6a.5.5 0 0 1 0 1h-6a.5.5 0 0 1-.5-.5"/>
+              </svg> Menu</a></li>
+            <li><a href="#" onclick="showSection('cart')"> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart" viewBox="0 0 16 16">
+                <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+              </svg> Cart</a></li>
+            <li><a href="#contact" onclick="showSection('contact')"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person-lines-fill" viewBox="0 0 16 16">
+                <path d="M6 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m-5 6s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zM11 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 0 1h-4a.5.5 0 0 1-.5-.5m.5 2.5a.5.5 0 0 0 0 1h4a.5.5 0 0 0 0-1zm2 3a.5.5 0 0 0 0 1h2a.5.5 0 0 0 0-1zm0 3a.5.5 0 0 0 0 1h2a.5.5 0 0 0 0-1z"/>
+              </svg> Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <div id="home" class="section">
+   
+        
+        <section class="intro-section">
+            <h2>Featured Dishes</h2>
+            <div class="featured-items">
+                <!-- Featured Item 1 -->
+                <div class="featured-item">
+                    <img src="https://i.pinimg.com/236x/ff/b8/e8/ffb8e8c94bf6210bf383e050520b00cf.jpg" alt="Pizza">
+                    <h3>Pizza</h3>
+                    <p>Delicious cheese pizza with a crispy crust.</p><br>
+                    <span class="price">&#8377; 450</span><br><br>
+                    <button onclick="addToCart('Pizza', 450)" class="btn">Add to Cart</button>
+                </div>
+
+                <!-- Featured Item 2 -->
+                <div class="featured-item">
+                    <img src="https://i.pinimg.com/236x/7f/00/02/7f0002e420607051b163f82bb9599ef3.jpg" alt="Burger">
+                    <h3>Burger</h3>
+                    <p>Juicy burger with fresh lettuce and tomato.</p><br>
+                    <span class="price">&#8377; 400</span><br><br>
+                    <button onclick="addToCart('Burger', 400)" class="btn">Add to Cart</button>
+                </div>
+
+                <!-- Featured Item 3 -->
+                <div class="featured-item">
+                    <img src="https://i.pinimg.com/236x/fa/9d/c0/fa9dc07f6d30fe4b5a3805a902fd3d6a.jpg" alt="Pasta">
+                    <h3>Pasta</h3>
+                    <p>Rich, creamy, and oh-so-delicious—Alfredo pasta perfection!</p><br>
+                    <span class="price">&#8377; 350</span><br><br>
+                    <button onclick="addToCart('Pasta', 350)" class="btn">Add to Cart</button>
+                </div>
+
+                <!-- Featured Item 4 -->
+                <div class="featured-item">
+                    <img src="https://i.pinimg.com/474x/a7/c0/31/a7c0318d104db1d37229d35e3400b39b.jpg" alt="Manchuria">
+                    <h3>Manchuria</h3>
+                    <p>Spicy, savory, and always satisfying in every bite!</p><br>
+                    <span class="price">&#8377; 300</span><br><br>
+                    <button onclick="addToCart('Manchuria', 300)" class="btn">Add to Cart</button>
+                </div>
+
+                <!-- Featured Item 5 -->
+                <div class="featured-item">
+                    <img src="https://i.pinimg.com/236x/f4/5f/1b/f45f1b1288a4129c98bf306a3071293b.jpg" alt="Fries">
+                    <h3>Fries</h3>
+                    <p>Crispy, golden fries-crispy outside, tender inside.</p><br>
+                    <span class="price">&#8377; 200</span><br><br>
+                    <button onclick="addToCart('Fries', 200)" class="btn">Add to Cart</button>
+                </div>
+
+                <!-- Featured Item 6 -->
+                <div class="featured-item">
+                    <img src="https://i.pinimg.com/236x/50/f1/7c/50f17c380525acf16c5ad8df185b1554.jpg" alt="Coffee">
+                    <h3>Coffee</h3>
+                    <p>Hot coffee to complement your meal.</p><br>
+                    <span class="price">&#8377; 250</span><br><br>
+                    <button onclick="addToCart('Coffee', 250)" class="btn">Add to Cart</button>
+                </div>
+            </div>
+            <button class="btn" onclick="showSection('menu')">Explore Full Menu</button>
+        </section>
+    </div>
+
+    <!-- Menu Section -->
+    <div id="menu" class="section" style="display: none;">
+        <main>
+            <section class="menu-section">
+                <h2>Our Menu</h2>
+                
+                <!-- Pizza -->
+                <div class="menu-item">
+                    <img src="https://i.pinimg.com/236x/ff/b8/e8/ffb8e8c94bf6210bf383e050520b00cf.jpg" alt="Pizza">
+                    <div class="item-details">
+                        <h3>Pizza</h3><br>
+                        <p>Delicious cheese pizza with a crispy crust.</p>
+                        <span class="price">&#8377; 450</span><br>
+                        <button onclick="addToCart('Pizza', 450)" class="btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Burger -->
+                <div class="menu-item">
+                    <img src="https://i.pinimg.com/236x/7f/00/02/7f0002e420607051b163f82bb9599ef3.jpg" alt="Burger">
+                    <div class="item-details">
+                        <h3>Burger</h3><br>
+                        <p>Juicy burger with fresh lettuce and tomato.</p>
+                        <span class="price">&#8377; 400</span><br>
+                        <button onclick="addToCart('Burger', 400)" class="btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Pasta -->
+                <div class="menu-item">
+                    <img src="https://i.pinimg.com/236x/fa/9d/c0/fa9dc07f6d30fe4b5a3805a902fd3d6a.jpg" alt="Pasta">
+                    <div class="item-details">
+                        <h3>Pasta</h3><br>
+                        <p>Creamy Alfredo pasta with grilled chicken.</p>
+                        <span class="price">&#8377; 350</span><br>
+                        <button onclick="addToCart('Pasta', 350)" class="btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- More items -->
+                <div class="menu-item">
+                    <img src="https://i.pinimg.com/474x/a7/c0/31/a7c0318d104db1d37229d35e3400b39b.jpg" alt="Salad">
+                    <div class="item-details">
+                        <h3>Manchuria</h3><br>
+                        <p>Fresh garden salad with a variety of veggies.</p>
+                        <span class="price">&#8377; 300</span><br>
+                        <button onclick="addToCart('Manchuria', 300)" class="btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="https://i.pinimg.com/236x/f4/5f/1b/f45f1b1288a4129c98bf306a3071293b.jpg" alt="Fries">
+                    <div class="item-details">
+                        <h3>Fries</h3><br>
+                        <p>Crispy golden French fries.</p>
+                        <span class="price">&#8377; 200</span><br>
+                        <button onclick="addToCart('Fries', 200)"  class="btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <img src="https://i.pinimg.com/236x/50/f1/7c/50f17c380525acf16c5ad8df185b1554.jpg" alt="Coffee">
+                    <div class="item-details">
+                        <h3>Coffee</h3><br>
+                        <p>Hot coffee to complement your meal.</p>
+                        <span class="price">&#8377; 250</span><br>
+                        <button onclick="addToCart('Coffee', 250)"  class="btn">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Additional Menu Items -->
+<div class="menu-item">
+    <img src="https://i.pinimg.com/236x/bd/46/dc/bd46dcdba75ee7bcc42af74b69b25182.jpg" alt="Naan">
+    <div class="item-details">
+        <h3>Naan</h3><br>
+        <p>Soft, warm, and irresistibly fluffy—Naan bread, the perfect bite!</p>
+        <span class="price">&#8377; 70</span><br>
+        <button onclick="addToCart('Naan', 70)"  class="btn">Add to Cart</button>
+    </div>
+</div>
+
+<div class="menu-item">
+    <img src="https://i.pinimg.com/736x/7b/b3/fa/7bb3fafb9d351f4ca4719406c8072f92.jpg" alt="Tacos">
+    <div class="item-details">
+        <h3>Tacos</h3><br>
+        <p>A perfect blend of savory fillings, crisp toppings, and a soft tortilla hug</p>
+        <span class="price">&#8377; 350</span><br>
+        <button onclick="addToCart('Tacos', 350)"  class="btn">Add to Cart</button>
+    </div>
+</div>
+
+<div class="menu-item">
+    <img src="https://i.pinimg.com/474x/7f/74/6b/7f746b3e4b8f8146acc162f1203687ef.jpg" alt="Steak">
+    <div class="item-details">
+        <h3>Biryani</h3><br>
+        <p>A fragrant symphony of spiced rice, tender meat, and rich aromas in every bite.</p>
+        <span class="price">&#8377; 500</span><br>
+        <button onclick="addToCart('Biryani', 500)"  class="btn">Add to Cart</button>
+    </div>
+</div>
+
+<div class="menu-item">
+    <img src="https://i.pinimg.com/236x/c1/56/96/c156967c09b6734fcd9a79f5b9230dd0.jpg" alt="Steak">
+    <div class="item-details">
+        <h3>Butter-Chicken</h3><br>
+        <p> Creamy, spiced tomato curry with tender, succulent chicken</p>
+        <span class="price">&#8377; 350</span><br>
+        <button onclick="addToCart('Butter-Chicken', 350)"  class="btn">Add to Cart</button>
+    </div>
+</div>
+<div class="menu-item">
+    <img src="https://i.pinimg.com/236x/18/8c/dc/188cdc234e99608a0b6265737ad15ccd.jpg" alt="Steak">
+    <div class="item-details">
+        <h3>South Indian Thali</h3><br>
+        <p> A vibrant platter of rice, curries, sambar, rasam, chutneys, and sweets, served with a side of tradition.</p>
+        <span class="price">&#8377; 450</span><br>
+        <button onclick="addToCart('South Indian Thali', 450)"  class="btn">Add to Cart</button>
+    </div>
+</div>
+<div class="menu-item">
+    <img src="https://i.pinimg.com/236x/62/95/5d/62955d4db7c3fe17c4de8c266ee84861.jpg" alt="Steak">
+    <div class="item-details">
+        <h3>Paneer Biryani</h3><br>
+        <p> A fragrant medley of spiced rice, fresh vegetables, and aromatic herbs in perfect harmony.</p>
+        <span class="price">&#8377; 450</span><br>
+        <button onclick="addToCart('Paneer Biryani', 450)"  class="btn">Add to Cart</button>
+    </div>
+</div>
+<div class="menu-item">
+    <img src="https://i.pinimg.com/236x/09/e4/ac/09e4acfe3778136b196f0202b45f49d5.jpg" alt="Steak">
+    <div class="item-details">
+        <h3>Paneer-Butter Masala</h3><br>
+        <p>Creamy, rich tomato gravy with soft, succulent paneer cubes.</p>
+        <span class="price">&#8377; 450</span><br>
+        <button onclick="addToCart('Paneer-Butter Masala', 450)"  class="btn">Add to Cart</button>
+    </div>
+</div>
+
+<div class="menu-item">
+    <img src="https://i.pinimg.com/236x/67/da/be/67dabec3c406c9235e3eafbfa642a102.jpg" alt="Ice Cream">
+    <div class="item-details">
+        <h3>Ice Cream</h3><br>
+        <p>A sweet, creamy delight, frozen to perfection in a variety of tempting flavors.</p>
+        <span class="price">&#8377; 150</span><br>
+        <button onclick="addToCart('Ice Cream', 150)"  class="btn">Add to Cart</button>
+    </div>
+</div>
+
+<div class="menu-item">
+    <img src="https://i.pinimg.com/236x/7f/cb/b3/7fcbb31377d7862713874b7e99611306.jpg" alt="Cheesecake">
+    <div class="item-details">
+        <h3>Cheesecake</h3><br>
+        <p>A rich, creamy filling on a crumbly crust, offering a perfect balance of sweetness and tang.</p>
+        <span class="price">&#8377; 300</span><br>
+        <button onclick="addToCart('Cheesecake', 300)"  class="btn">Add to Cart</button>
+    </div>
+</div>
+
+<div class="menu-item">
+    <img src="https://i.pinimg.com/236x/63/66/dc/6366dc06d595e6fe195a17fd36171cec.jpg" alt="Vegetable Stir Fry">
+    <div class="item-details">
+        <h3>Gulab Jamun</h3><br>
+        <p>Soft, spongy dough balls soaked in fragrant sugar syrup, offering a warm, sweet indulgence.</p>
+        <span class="price">&#8377; 200</span><br>
+        <button onclick="addToCart('Gulab Jamun', 200)"  class="btn">Add to Cart</button>
+    </div>
+</div>
+
+            </section>
+        </main>
+    </div>
+
+    <!-- Cart Section -->
+    <div id="cart" class="section" style="display: none;" >
+        <main>
+            <section class="cart-section" id="cart-card" >
+                <h2>Your Cart</h2><br>
+                <ul id="cart-items"><br>
+                    <!-- Items will be dynamically added here -->
+                </ul><br>
+                <p>Total: &#8377;<span id="total-amount">0.00</span></p><br>
+                <button onclick="checkout()" class="btn">Checkout</button>
+            </section>
+        </main>
+    </div>
+
+    <!-- Contact Section -->
+    <div id="contact" class="section" style="display: none;">
+        <section class="contact-section">
+            <h2 style="color: rgb(9, 6, 22);">Contact Us</h2>
+            <form id="contact-form">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+            </form><br>
+            <h3 style="color: rgb(9, 6, 22);">Find Us Here:</h3><br>
+        <p>Visit our restaurant at:</p>
+        <p>cvr college,vastunagar,ibrahimpatnam,501510</p><br><br>
+        <a href="https://www.google.com/maps/place/cvr college,+vastunagar+ibrahimpatnam,+501510" target="_blank"
+             class="btn">View on Google Maps</a>
+        </section>
+    </div>
+    <script>
+        // Check if the user is logged in
+        const loggedInUser = sessionStorage.getItem('loggedInUser');
+
+        if (!loggedInUser) {
+            alert("You must log in first!");
+            window.location.href = "login.html"; // Redirect to login if not logged in
+        } else {
+            // Show a personalized greeting if logged in
+            document.getElementById("greeting").innerHTML = `Hello, ${loggedInUser}!`;
+        }
+    </script>
+
+    <script src="script.js"></script>
+    <script>
+        // Function to show the selected section and hide others
+        function showSection(section) {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(sec => {
+                sec.style.display = sec.id === section ? 'block' : 'none';
+            });
+            if (section === 'cart') {
+                updateCart();
+            }
+        }
+
+        // Show the home section by default on page load
+        showSection('home');
+    </script>
+</body>
+</html>
+
+
